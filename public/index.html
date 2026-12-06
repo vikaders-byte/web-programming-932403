@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волонтер и социальный активист</title>
+    <style>
+        footer {  padding: 2rem 1rem; width: auto;
+            text-align: center; color: var(--color-primary);
+            background-color: var(--color-accent);
+            font-size: smaller; position:static;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json">
+</head>
+<body class="container"> 
+    <!--Работа над основной разметкой сайта
+    Заголовок страницы -->
+    <header class="main_head">
+        <h1>Таргаева Виктория</h1>
+        <p>Волонтер и социальный активист</p>
+        
+        <a href="about.html" class="go_list">Обо мне</a>
+
+        <button id="theme-toggle">Тёмная тема</button>
+    </header>
+    <!--Меню-->
+    <nav class="main-nav" aria-label="Главная навигация">
+        <a href="#time">Таймер</a>
+        <a href="#actions">Текущие акции</a>
+        <a href="#roles">Роли в команде</a>
+        <a href="#contact">Обратная связь</a>
+    </nav>
+    <!--Основная разметка-->
+    <main class="content">
+        <section id="time">
+            <h2>Таймер обратного отсчета</h2>
+        <form id="timer">
+            <label class="tim">Секунды: <input type="number" id="seconds" class="seconds" min="1" value="60"></label>
+            <button type="submit">Пуск</button>
+        </form>
+        <div id="result" class="result"></div>
+        </section>
+        <section id="actions">
+            <h2>Текущие акции</h2>
+            <div class="actions-controls">
+                <button id="add-action-btn" type="button">Добавить акцию</button>
+                <button id="toggle-actions-btn" type="button">Скрыть акции</button>
+            </div>
+            <div id="actions-list" class="art_action">
+                <!-- Карточки акций генерируются через JS -->
+            </div>
+        </section>
+        
+        <section id="roles">
+            <h2>Роли в команде</h2>
+            <div class="art_roles">
+                <article class="role-card">
+                    <div class="role-icon" >📋</div>
+                    <h3 class="art_m_text">Организатор</h3>
+                    <p>Планирует мероприятие, подготавливает место проведения, собирает 
+                        команду.</p>
+                </article>
+                <article class="role-card">
+                    <div class="role-icon" >🛠️</div>
+                    <h3 class="art_m_text">Участник</h3>
+                    <p>Исполняет указания руководителя или организатора, помогает во 
+                        время мероприятия.</p>
+                </article>
+                <article class="role-card">
+                    <div class="role-icon" >👩‍🍳</div>
+                    <h3 class="art_m_text">Волонтер</h3>
+                    <p>Вместе с командой выполняет общественно значимую работу.</p>
+                </article>
+            </div>
+        </section>
+        <!--Настройка окна обратной связи -->
+        <section id="contact" class="back_signal">
+            <h2>Обратная связь</h2>
+            <form action="index.html">
+            <div class="form-group">
+                <label for="name">Имя:</label>
+                <input type="text" name="name" id="name" placeholder="Иванов Иван Иванович" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="email@domain.com" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Сообщение:</label>
+                <textarea name="message" id="message" rows="4" placeholder="Введите ваше сообщение:"></textarea>
+            </div>
+            <button class="heart" type="submit"><span style="transform: rotate(45deg); display: block;">➤</span></button>
+            </form>
+        </section>
+    </main>
+    <!--Нижняя панель -->
+    <footer><p>&copy; 2026 Сайт Таргаевой Виктории. Все права защищены.</p></footer>
+    <script src="scrip.js"></script>
+</body>
+</html>

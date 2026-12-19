@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доска объявлений купли-продажи</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <h1>Доска объявлений купли-продажи</h1>
+        <button id="theme_toggle">Тёмная тема</button>
+        <button id="add_ad_btn" class="btn_primary">+ Добавить объявление</button>
+    </header>
+    <nav class="main_nav">
+        <a href="#ads">Объявления</a>
+        <a href="#own_ads">Создать объявление</a>
+        <a href="#contact">Обратная связь</a>
+    </nav>
+    <main>
+        <div id="filt_and_ads" class="filt_and_ads">
+            <aside class="filter" id="filter">
+                <h3>Фильтр и поиск</h3>
+                <div class="filter_group">
+                    <label for="search_input">Поиск: 
+                        <input type="text" id="search_input" placeholder="Введите название...">
+                    </label>
+                </div>
+
+                <div class="filter_group">
+                    <label for="category_filter">Фильтровать по категории:
+                        <select id="category_filter">
+                            <option value="">Все категории</option>
+                            <option value="electronics">Электроника</option>
+                            <option value="clothing">Одежда</option>
+                            <option value="books">Книги</option>
+                            <option value="furniture">Мебель</option>
+                            <option value="vehicles">Транспорт</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="filter_group">
+                    <label for="status_filter">По статусу товара: 
+                        <select id="status_filter">
+                            <option value="active">Активные</option>
+                            <option value="sold">Проданные</option>
+                            <option value="archived">Архив</option>
+                            <option value="">Все</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="filter_group">
+                    <label for="min_price">Цена от 
+                        <input type="number" id="min_price" placeholder="0" min="0">
+                    </label>
+                </div>
+
+                <div class="filter_group">
+                    <label for="max_price">Цена до
+                        <input type="number" id="max_price" placeholder="100000" min="0">
+                    </label>
+                </div>
+
+                <button type="submit" id="apply_filters" class="btn_primary">Применить</button>
+                <button type="reset" id="reset_filters" class="btn_secondary">Сбросить</button>
+            </aside>
+            <div id="ads" class="ads">
+                <h2>Объявления</h2>
+                <div class="ads_card" id="ads_card">
+                    <p class="loading">Загрузка...</p>
+                </div>
+            </div>
+        </div>
+        <section id="own_ads" class="hidden">
+            <h2 id="modal_title">Добавьте собственное объявление!</h2>
+                <form id="ads_form" class="ads_form">
+                    <input type="hidden" id="ad_id" value="">
+                    <div class="ads_group" >
+                        <label for="ads_name">Название товара: 
+                            <input type="text" name="ads_name" id="ads_name" required></label>
+                    </div>
+                    <div class="ads_group" >
+                        <label for="description">Описание: 
+                            <textarea id="description" rows="4" required></textarea></label>
+                    </div>
+                    <div class="ads_group" >
+                        <label for="price">Цена: 
+                            <input type="number" name="price" id="price" required></label>
+                    </div>
+                    <div class="ads_group" >
+                        <label for="category">Категория: 
+                        <select name="category" id="category" class="category" required>
+                            <option value="">Выберите из предложенных...</option>
+                            <option value="electronics">Электроника</option>
+                            <option value="clothing">Одежда</option>
+                            <option value="books">Книги</option>
+                            <option value="furniture">Мебель</option>
+                            <option value="vehicles">Транспорт</option>
+                            <option value="other">Другое</option>
+                        </select></label>
+                    </div>
+                    <div class="ads_group" >
+                        <label for="status">Состояние товара: 
+                        <select name="status" id="status" class="status" required>
+                        <option value="">Выберите из предложенных...</option>
+                        <option value="active">Пердложение активно</option>
+                        <option value="sold">Продано</option>
+                        <option value="archived">В архиве</option>
+                    </select></label>
+                    </div>
+                    <button type="submit" class="btn_primary">Отправить</button>
+                    <button type="reset" class="btn_secondary">Сбросить</button>
+                </form>
+            </section>
+        <section id="contact" class="contact">
+            <h2>Обратная связь</h2>
+            <p>Свяжитесь с нами по email: vikaders@mail.ru</p>
+        </section>
+    </main>
+    <footer><p>&copy; 2026 Сайт Таргаевой Виктории. Все права защищены.</p></footer>
+    <script src="scrip.js"></script>
+</body>
+</html>

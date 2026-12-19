@@ -1,0 +1,15 @@
+{
+  "name":"Доска объявлений купли-продажи",
+  "short_name":"Купли-продажа",
+  "start_url":"/",
+  "display":"standalone",
+  "background_color":"#f1f0d5",
+  "theme_color":"#139413",
+  "icons": [
+    {
+      "src":"/icons/icon-192.png",
+      "sizes":"192x192",
+      "type":"image/png"
+    }
+  ]
+}
